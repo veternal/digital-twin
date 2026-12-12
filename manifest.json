@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0-rc.1",
+  "authority_mode": "external-live",
+  "files": {
+    "CHANGELOG.md": "3c1cd00c0e878bf35583a94ffb62a8a1592997d370a962d523f7d9bec90fc4b0",
+    "README.md": "b4eda9ab23c9586c0982b0b4f8cf088cb73349d2e4cb9fbdd060d038a4da4155",
+    "SKILL.md": "77c05b4512f177c24b4b95a011ec04275541abf87d2a95bd0cc738540bffdb1c",
+    "assets/template-snapshots/AI执行任务包模板.md": "0489474e6657bfc6a4e904b7bf26e126ec6a4630205b1b9694dda88ed3920e94",
+    "assets/template-snapshots/GitDiff复核模板.md": "f2f99656ccb76aba0bff595dbb49c89cd5e5ef02c96c52dabfa726c4ee30731f",
+    "assets/template-snapshots/研发Plan模板.md": "9f1583f24b8ade3228c2aeefe3a1f36f8b9d24269a411e23556660cdc14f0ce2",
+    "assets/template-snapshots/研发任务总结模板.md": "b65b92c06e759979a4a7e56ddcb4ecee3e5383607ab6d0b96376e5b81c12dd1a",
+    "assets/template-snapshots/项目页模板.md": "0ddc5da7cffb0fa348d9d0a2ca52121e136cfafec972272d8715813c1fa0241d",
+    "config/sources.json": "b0cf86618d576253498f4e6a9ee562bc2d69c9ef1a1433ee41b0a1161752d9e3",
+    "docs/SOURCE-AUDIT.md": "fe9745ced2ff8e081756314a73af40e14964ab2e1259023cf403fcaf768855f6",
+    "docs/archives/README.md": "07e6bc7d5adda75f8f67f6e0e22afee30260078274f1a35d08e9cb67bf167425",
+    "docs/archives/数字分身研发协作流程.md": "e68815f4855caf85fb02d15adfa2dc8e69846d5aeee1048d459711e8551e82c6",
+    "docs/archives/数字分身研发工作流程_文件映射_交互版.html": "7479486be5e0875fd291adc6aa40a07f2123a9ab365f9771ca27c36a3b6b3ea9",
+    "references/01-start.md": "d81c048ae039923323c81382eb54fe06615dfebe852997ca7ff3526558871fce",
+    "references/02-analysis.md": "231c46913cdb76cd555dc34969e51c6ff0e2fafc424ca3469acdb0ea1f51cb7c",
+    "references/03-plan-dispatch.md": "2acbba1977c4ddfe02054a334112282e4976a6c094a221e585de8cd6a226560f",
+    "references/04-execute.md": "f8b7b226b39af22fde85ca4804d01676ebc76f688948b7940f0472268f572108",
+    "references/05-review.md": "1d8f8c21b66660d41650af937c51639a6d25de4848503c649ade68c02442f38f",
+    "references/06-close.md": "cb231250cbeb8c7ef6892f9878a9307fb452734ae91ddff81d652ccbe7bdc710",
+    "references/07-integration.md": "d483412fab8890fc7e9c166c9c0969f648eab8465b80a4ff1710ad0a909dbdaf",
+    "references/INDEX.md": "dc7e2f26cf2f075900b97e8d15e16a028cd35438cb62f501ab3e34fa1aef6f7d",
+    "references/snapshots/个人研发风险与质量控制_V3.1.md": "622f47b93b2e9058e1c7071674fb394fbf24c4c7da1ddec0b0e402433b8d6063",
+    "references/snapshots/个人能力成长与数字分身边界_V3.1.md": "fc195792be037f294ec386171a0174cc96d349dce236847b1ff11bcad9613a15",
+    "references/snapshots/数字分身落地方案_V1.4.3.md": "c2184380a1ceb1080bd62b2148140beee7db43041357a3c81f0b82cb3dda2ecc",
+    "references/snapshots/数字分身规则.md": "3b8b48bb1dfdfdcb086b2c80f83eaadb81cc6a8a66e8b8650af650b990361150",
+    "scripts/validate.py": "ed608aed74def0fee8cd10095d32f2ce64d869ab6c1c2dc3b0dbee1bdd3e2a43",
+    "tests/ACCEPTANCE.md": "372b4db2d0f56d21732a1ccd86a93533af8b649f118d6c8bc1516e326414a4d4"
+  }
+}
