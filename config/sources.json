@@ -1,88 +1,106 @@
 {
-  "schema_version": 1,
-  "authority_mode": "external-live",
+  "schema_version": 2,
+  "authority_mode": "repository-live",
   "expected_scheme": "V1.4.3",
-  "last_reported_rule_date": "2026-11-05",
+  "last_reported_rule_date": "2026-12-12",
   "task_root": "E:\\projects\\myDev\\50-工作区\\研发任务",
   "sources": [
     {
       "id": "plan",
-      "source_path": "E:\\projects\\myDev\\数字分身落地方案_V1.4.3.md",
+      "source_path": "authority/数字分身落地方案_V1.4.3.md",
       "snapshot_path": "references/snapshots/数字分身落地方案_V1.4.3.md",
       "snapshot_sha256": "c2184380a1ceb1080bd62b2148140beee7db43041357a3c81f0b82cb3dda2ecc",
-      "source": "会话附件，未经本机现役重新核验",
-      "snapshot_status": "历史快照；禁止作为自动回退正本"
+      "snapshot_status": "历史快照；禁止作为自动回退正本",
+      "legacy_path": "E:\\projects\\myDev\\数字分身落地方案_V1.4.3.md",
+      "legacy_sha256": "c2184380a1ceb1080bd62b2148140beee7db43041357a3c81f0b82cb3dda2ecc",
+      "snapshot_origin": "会话附件（RC.1 封装时）"
     },
     {
       "id": "rules",
-      "source_path": "E:\\knowledge\\程群的知识库\\_meta\\数字分身规则.md",
+      "source_path": "authority/_meta/数字分身规则.md",
       "snapshot_path": "references/snapshots/数字分身规则.md",
       "snapshot_sha256": "3b8b48bb1dfdfdcb086b2c80f83eaadb81cc6a8a66e8b8650af650b990361150",
-      "source": "会话附件，未经本机现役重新核验",
-      "snapshot_status": "历史快照；禁止作为自动回退正本"
+      "snapshot_status": "历史快照；禁止作为自动回退正本",
+      "legacy_path": "E:\\knowledge\\程群的知识库\\_meta\\数字分身规则.md",
+      "legacy_sha256": "f5be30d86321f3395a4b12efadaeefe9888280f6660be35647c571d458a56459",
+      "snapshot_origin": "会话附件（RC.1 封装时）"
     },
     {
       "id": "risk",
-      "source_path": "E:\\knowledge\\程群的知识库\\10-原始资料\\操作记录\\数字分身方法\\个人研发风险与质量控制_V3.1.md",
+      "source_path": "authority/methods/个人研发风险与质量控制_V3.1.md",
       "snapshot_path": "references/snapshots/个人研发风险与质量控制_V3.1.md",
       "snapshot_sha256": "622f47b93b2e9058e1c7071674fb394fbf24c4c7da1ddec0b0e402433b8d6063",
-      "source": "会话附件，未经本机现役重新核验",
-      "snapshot_status": "附件哈希前缀与用户此前 Work 报告相符；当前仍需核对",
-      "reported_prefix": "622f47b93b2e"
+      "snapshot_status": "历史原文；迁移时已用旧正本完整哈希核对",
+      "reported_prefix": "622f47b93b2e",
+      "legacy_path": "E:\\knowledge\\程群的知识库\\10-原始资料\\操作记录\\数字分身方法\\个人研发风险与质量控制_V3.1.md",
+      "legacy_sha256": "622f47b93b2e9058e1c7071674fb394fbf24c4c7da1ddec0b0e402433b8d6063",
+      "snapshot_origin": "会话附件（RC.1 封装时）"
     },
     {
       "id": "growth",
-      "source_path": "E:\\knowledge\\程群的知识库\\10-原始资料\\操作记录\\数字分身方法\\个人能力成长与数字分身边界_V3.1.md",
+      "source_path": "authority/methods/个人能力成长与数字分身边界_V3.1.md",
       "snapshot_path": "references/snapshots/个人能力成长与数字分身边界_V3.1.md",
       "snapshot_sha256": "fc195792be037f294ec386171a0174cc96d349dce236847b1ff11bcad9613a15",
-      "source": "会话附件，未经本机现役重新核验",
-      "snapshot_status": "附件哈希前缀与用户此前 Work 报告相符；当前仍需核对",
-      "reported_prefix": "fc195792be03"
+      "snapshot_status": "历史原文；迁移时已用旧正本完整哈希核对",
+      "reported_prefix": "fc195792be03",
+      "legacy_path": "E:\\knowledge\\程群的知识库\\10-原始资料\\操作记录\\数字分身方法\\个人能力成长与数字分身边界_V3.1.md",
+      "legacy_sha256": "fc195792be037f294ec386171a0174cc96d349dce236847b1ff11bcad9613a15",
+      "snapshot_origin": "会话附件（RC.1 封装时）"
     },
     {
       "id": "template:项目页模板.md",
-      "source_path": "E:\\knowledge\\程群的知识库\\40-模板\\项目页模板.md",
+      "source_path": "authority/40-模板/项目页模板.md",
       "snapshot_path": "assets/template-snapshots/项目页模板.md",
       "snapshot_sha256": "0ddc5da7cffb0fa348d9d0a2ca52121e136cfafec972272d8715813c1fa0241d",
       "previously_reported_live_sha256": "09c143ee9b051225d4e522e9e4382304a8ff46c9565cd7f24e2b29b44bcba226",
-      "source": "2026-10-19 重生成版 ZIP",
-      "snapshot_status": "与历史报告的现役哈希不同；禁止直接用于正式任务"
+      "snapshot_status": "与历史报告的现役哈希不同；禁止直接用于正式任务",
+      "legacy_path": "E:\\knowledge\\程群的知识库\\40-模板\\项目页模板.md",
+      "legacy_sha256": "09c143ee9b051225d4e522e9e4382304a8ff46c9565cd7f24e2b29b44bcba226",
+      "snapshot_origin": "2026-10-19 重生成版 ZIP"
     },
     {
       "id": "template:研发Plan模板.md",
-      "source_path": "E:\\knowledge\\程群的知识库\\40-模板\\研发Plan模板.md",
+      "source_path": "authority/40-模板/研发Plan模板.md",
       "snapshot_path": "assets/template-snapshots/研发Plan模板.md",
       "snapshot_sha256": "9f1583f24b8ade3228c2aeefe3a1f36f8b9d24269a411e23556660cdc14f0ce2",
       "previously_reported_live_sha256": "508693d145124fc831078dd15889cf1d18d4b2731381844a2ddf6eaeb40f2ec9",
-      "source": "2026-10-19 重生成版 ZIP",
-      "snapshot_status": "与历史报告的现役哈希不同；禁止直接用于正式任务"
+      "snapshot_status": "与历史报告的现役哈希不同；禁止直接用于正式任务",
+      "legacy_path": "E:\\knowledge\\程群的知识库\\40-模板\\研发Plan模板.md",
+      "legacy_sha256": "508693d145124fc831078dd15889cf1d18d4b2731381844a2ddf6eaeb40f2ec9",
+      "snapshot_origin": "2026-10-19 重生成版 ZIP"
     },
     {
       "id": "template:AI执行任务包模板.md",
-      "source_path": "E:\\knowledge\\程群的知识库\\40-模板\\AI执行任务包模板.md",
+      "source_path": "authority/40-模板/AI执行任务包模板.md",
       "snapshot_path": "assets/template-snapshots/AI执行任务包模板.md",
       "snapshot_sha256": "0489474e6657bfc6a4e904b7bf26e126ec6a4630205b1b9694dda88ed3920e94",
       "previously_reported_live_sha256": "8f42dd679a63a1aedfaf2491dba77c139cb3f6d01c81fff97a65ffe6e3d7ef68",
-      "source": "2026-10-19 重生成版 ZIP",
-      "snapshot_status": "与历史报告的现役哈希不同；禁止直接用于正式任务"
+      "snapshot_status": "与历史报告的现役哈希不同；禁止直接用于正式任务",
+      "legacy_path": "E:\\knowledge\\程群的知识库\\40-模板\\AI执行任务包模板.md",
+      "legacy_sha256": "8f42dd679a63a1aedfaf2491dba77c139cb3f6d01c81fff97a65ffe6e3d7ef68",
+      "snapshot_origin": "2026-10-19 重生成版 ZIP"
     },
     {
       "id": "template:GitDiff复核模板.md",
-      "source_path": "E:\\knowledge\\程群的知识库\\40-模板\\GitDiff复核模板.md",
+      "source_path": "authority/40-模板/GitDiff复核模板.md",
       "snapshot_path": "assets/template-snapshots/GitDiff复核模板.md",
       "snapshot_sha256": "f2f99656ccb76aba0bff595dbb49c89cd5e5ef02c96c52dabfa726c4ee30731f",
       "previously_reported_live_sha256": "bf4452ea18778c10af9b1fd7e2889e82afeb0e595550bcc1547734364fd60f93",
-      "source": "2026-10-19 重生成版 ZIP",
-      "snapshot_status": "与历史报告的现役哈希不同；禁止直接用于正式任务"
+      "snapshot_status": "与历史报告的现役哈希不同；禁止直接用于正式任务",
+      "legacy_path": "E:\\knowledge\\程群的知识库\\40-模板\\GitDiff复核模板.md",
+      "legacy_sha256": "bf4452ea18778c10af9b1fd7e2889e82afeb0e595550bcc1547734364fd60f93",
+      "snapshot_origin": "2026-10-19 重生成版 ZIP"
     },
     {
       "id": "template:研发任务总结模板.md",
-      "source_path": "E:\\knowledge\\程群的知识库\\40-模板\\研发任务总结模板.md",
+      "source_path": "authority/40-模板/研发任务总结模板.md",
       "snapshot_path": "assets/template-snapshots/研发任务总结模板.md",
       "snapshot_sha256": "b65b92c06e759979a4a7e56ddcb4ecee3e5383607ab6d0b96376e5b81c12dd1a",
       "previously_reported_live_sha256": "dc0cf737483f0cc09e5dacd3ec226f998c716b75433c9ffea785205b8a9490cb",
-      "source": "2026-10-19 重生成版 ZIP",
-      "snapshot_status": "与历史报告的现役哈希不同；禁止直接用于正式任务"
+      "snapshot_status": "与历史报告的现役哈希不同；禁止直接用于正式任务",
+      "legacy_path": "E:\\knowledge\\程群的知识库\\40-模板\\研发任务总结模板.md",
+      "legacy_sha256": "dc0cf737483f0cc09e5dacd3ec226f998c716b75433c9ffea785205b8a9490cb",
+      "snapshot_origin": "2026-10-19 重生成版 ZIP"
     }
   ]
 }

@@ -1,4 +1,4 @@
-# 07 myself / wxdl-pipeline / Orca 协作契约（候选适配）
+# 07 myself / wxdl-pipeline / Orca 协作契约
 
 本契约用于独立 Skill 协作，不修改任何现役制度或流水线定义，不增加第四个 Skill。
 
@@ -18,5 +18,6 @@
 - Worker 默认输出记忆候选（类型、事实/决定、证据、环境、时间、长期价值）；建议主控汇总去重再按 myself 自身规则处理，避免并发修改。不得以记忆写入权限绕过项目事实及制度确认。普通 Agent 的既有记忆授权不因本契约而改变。
 - pipeline 改进归 pipeline；治理改进归制度确认；个人记忆归 myself。运行时不能通过互相复制形成双权威。
 
-## 集成状态
-本包没有取得 wxdl-pipeline 最新源码或 Orca 实际配置，未验证具体 stage ID、HANDOFF 字段、插件安装或写权限。正式接入前逐条映射现役规则与真实阶段，核查第 1–9 步只读/第 10 步白名单等此前用户描述是否仍有效，明确业务写入与产物写入边界。不擅自新增 S 阶段或修改 DAG。
+## 已实现的接口与实机验收
+
+wxdl-pipeline v1.3.18 的 specs/00-governance.md 定义派工身份和联用接口。用户选联用时，主控先完成启动门禁，在已有第 9.5 步把真实签认绑定到同一 REQ，核对 artifacts 与全部组件基线。第 10 步使用流水线 scripts/check_run.py 在主控派工前和 Worker 实施前复验，保留双源 START-DEV 记录及越界拒绝证据。Run 或 Plan 改变即撤销旧派工。施工图、Orca 状态与记忆均不能写回正式状态。没有真实的受限工位时保留只读。独立使用 digital-twin 无需 Orca 或 myself。
