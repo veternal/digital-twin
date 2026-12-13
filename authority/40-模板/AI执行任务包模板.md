@@ -26,7 +26,7 @@ created: "YYYY-MM-DD"
 - **child-reqs：** 仅 CROSS 协调任务填写；否则填写 N/A
 - **Workspace Root：** 经文件系统或用户提供的信息核实；CROSS 协调任务可填 N/A
 - **Workspace 根 `project-context.md`：** 实际路径或检索缺口
-- **任务工作目录：** `E:\projects\myDev\50-工作区\研发任务\<REQ-ID>\`（填写已核实的绝对路径）
+- **任务工作目录：** `C:\wxdl-tasks\<REQ-ID>\`（填写已核实的绝对路径）
 - **当前状态：** <从待分析、Plan中、待确认、开发中、阻塞/等待、待复核、待提交/上线、已上线待验证、功能完成、最终闭环、暂停、取消中填写一个当前真实状态>
 - **Plan 正本路径：** `plan.md`
 - **Plan 版本：**

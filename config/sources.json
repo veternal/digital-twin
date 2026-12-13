@@ -3,7 +3,7 @@
   "authority_mode": "repository-live",
   "expected_scheme": "V1.4.3",
   "last_reported_rule_date": "2026-12-12",
-  "task_root": "E:\\projects\\myDev\\50-工作区\\研发任务",
+  "task_root": "C:\\wxdl-tasks",
   "sources": [
     {
       "id": "plan",
