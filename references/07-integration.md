@@ -20,4 +20,8 @@
 
 ## 已实现的接口与实机验收
 
-wxdl-pipeline v1.3.18 的 specs/00-governance.md 定义派工身份和联用接口。用户选联用时，主控先完成启动门禁，在已有第 9.5 步把真实签认绑定到同一 REQ，核对 artifacts 与全部组件基线。第 10 步使用流水线 scripts/check_run.py 在主控派工前和 Worker 实施前复验，保留双源 START-DEV 记录及越界拒绝证据。Run 或 Plan 改变即撤销旧派工。施工图、Orca 状态与记忆均不能写回正式状态。没有真实的受限工位时保留只读。独立使用 digital-twin 无需 Orca 或 myself。
+文心雕龙工作站自 wxdl-pipeline v1.3.20 起按 `specs/00-governance.md` 执行文件事后检测。主控在原第 9.5 步把已确认 Plan、有效 Task、逐组件基线和 START-DEV 双源记录绑定到同一 Run/REQ。主控派工前、Worker 写前运行 check_run.py 验明身份。主控派工前固定文件清单、观察范围和基线摘要。full-access 会话可在已批准范围内自动施工，无须逐文件请用户审批。
+
+Worker 收工后，主控使用原派工参数运行 check_run.py --phase acceptance，由该入口重验绑定并调用 check_scope.py 核对文件，保存退出码、实际变化与前后哈希。超出授权路径或缺少可信证据即 HOLD；受保护正本有未授权变动即 TAMPERED。异常时保留现场，停止后续派工、验收、状态更新和关闭。通过后仍由独立复核方逐项核对实际代码 Diff 和既有 WIP，用户按原门禁决定。变更 Run、Plan 或授权范围时撤销旧派工。数据库写入单独授权，环境门禁照常执行。
+
+此约定适用于文心雕龙文件验收。快照覆盖登记范围在开工、收工两个时点的差异；同权限进程仍可能写出范围或把内容改回。

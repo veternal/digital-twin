@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0-rc.4",
+  "version": "1.0.0-rc.5",
   "authority_mode": "repository-live",
   "files": {
     ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
-    "CHANGELOG.md": "31fad2abe29bb4452ef5e5c4e319f88ca709e33f2c307b210522e5e2f89a84b9",
-    "README.md": "e3682599c346112e951494e3ebba4600d08f86f74856a110f1a1ff4806005482",
-    "SKILL.md": "d590e43aa48db9389c3e8353777360e5b7fef5038ff66ed6fb20efbb3fb2da70",
+    "CHANGELOG.md": "109d68dd3d6adbc95a8d468f1edb80a755cfa4c2944c3e911f9da315a374b9ef",
+    "README.md": "af40ba04f76133dbc92be3cac3fac137cc004584901a00849d3cd798dfb346a9",
+    "SKILL.md": "10b758318aead9e2186d4e95ae01d9a6a11fcc61e24932551e53fd49a6c52629",
     "assets/template-snapshots/AI执行任务包模板.md": "0489474e6657bfc6a4e904b7bf26e126ec6a4630205b1b9694dda88ed3920e94",
     "assets/template-snapshots/GitDiff复核模板.md": "f2f99656ccb76aba0bff595dbb49c89cd5e5ef02c96c52dabfa726c4ee30731f",
     "assets/template-snapshots/研发Plan模板.md": "9f1583f24b8ade3228c2aeefe3a1f36f8b9d24269a411e23556660cdc14f0ce2",
@@ -29,10 +29,10 @@
     "references/01-start.md": "6b8b7a0e1238d7df3627234b6d64f9fe3183baa2ad0786a2c314d4c0e5e70450",
     "references/02-analysis.md": "99110232a20fe11362a7f26eec8fd47f4d64e5220c6eed8d337b64d276bd7c96",
     "references/03-plan-dispatch.md": "678c60ad574fc67286ef820bc5140c1f5a40055b2e9181cc7d4c317016e47e0f",
-    "references/04-execute.md": "f8b7b226b39af22fde85ca4804d01676ebc76f688948b7940f0472268f572108",
-    "references/05-review.md": "222f14117ae2c7e32c80701effbf196e4c4caed2ecf7c3a9dced13a58a3c4bff",
+    "references/04-execute.md": "c45df82b00fee736fc3bfd6ca6743ead3220ce18d5aa1448d57fe9fb3265ba8a",
+    "references/05-review.md": "4c62d1788ef82a043c631b2dad5833e00da93c577ad97536153646c6d5ae4a31",
     "references/06-close.md": "e887b2a6486285734996b43d466ee0cd78c01238c9d4467173e29893ba1544dc",
-    "references/07-integration.md": "6fd85a9c856caaf60d421fdd9bb4af16c79c2d8ed8d73670e8aea1cb200b9520",
+    "references/07-integration.md": "c034883fd4126df11763ec6c76eaf6eb243ccb6f91ddb0c1edc6968d90685998",
     "references/INDEX.md": "aa640dbca48233c0ab7c2b72efbe413a6b78527715d840699d39bb32f6024a4d",
     "references/snapshots/个人研发风险与质量控制_V3.1.md": "622f47b93b2e9058e1c7071674fb394fbf24c4c7da1ddec0b0e402433b8d6063",
     "references/snapshots/个人能力成长与数字分身边界_V3.1.md": "fc195792be037f294ec386171a0174cc96d349dce236847b1ff11bcad9613a15",
@@ -40,7 +40,7 @@
     "references/snapshots/数字分身规则.md": "3b8b48bb1dfdfdcb086b2c80f83eaadb81cc6a8a66e8b8650af650b990361150",
     "scripts/migrate_legacy.py": "1d5bdc92d194b516927a7098b89e444832a04c2e40fc5f0b43f1be4862305a85",
     "scripts/validate.py": "dc2b61f0b061d2ab5d8a8c57598a5b4a8d63682c7b085282710aa1d40c29d746",
-    "tests/ACCEPTANCE.md": "0ce71bf9929c2666e0d63c7147b8df2f087146b36bfece318510b72a40099926",
+    "tests/ACCEPTANCE.md": "52abb0934a53cde4d64e56733b6570c7a29e1972abc76251e36c80525b07dacf",
     "tests/test_migrate_legacy.py": "2daea2e0d798caf0ca282b3ef32c8470991c64c3edae35f81ed3488ffc46ddfd",
     "tests/test_validate.py": "99d8d4469213470d9ad74503952a951ac86fe9d148243e41e1279ea768404798"
   }

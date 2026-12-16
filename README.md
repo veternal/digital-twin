@@ -1,4 +1,4 @@
-# digital-twin 1.0.0-rc.3
+# digital-twin 1.0.0-rc.5
 
 四份现役制度和五份现役模板的正本归入本仓 [authority](authority/)。[来源配置](config/sources.json) 逐项登记对应路径；所有 source_path 都相对仓库根目录。通过 E 盘旧路径读取时，应由文件符号链接打开同一份仓库正本。
 
